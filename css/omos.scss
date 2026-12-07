@@ -22,7 +22,7 @@ body {
         position: absolute;
         padding: 5rem;
     }
-    
+
     .title {
         font-size: 5rem;
     }
@@ -46,7 +46,6 @@ body {
         grid-template-rows: repeat(4, 1fr);
 
         div {
-            width: 25;
             padding: 1em;
         }
     }
@@ -60,6 +59,8 @@ body {
     }
 }
 
+/*Sektion 4: Sociale medier*/
+
 .sec4 {
     .some {
         display: flex;
@@ -67,5 +68,19 @@ body {
             width: 24px;
             height: 24px;
         }
+    }
+}
+
+/*Sektion 5: Studiet*/
+
+.sec5 {
+    .grid2 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+    }
+
+    img {
+        padding: 1em;
     }
 }
