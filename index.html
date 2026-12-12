@@ -4,8 +4,476 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rosenfeldt forside</title>
+    <!-- Skrifttype: Jost -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+    <a class="skip-link" href="#main-content">
+    </a>
+
+    <header class="site-header">
+
+        <!-- Sekundær navigation -->
+        <nav class="secondary-nav" aria-label="Sekundær navigation">
+            <ul>
+                <li>
+                    <details class="dropdown">
+                        <summary>Skoler &amp; institutioner</summary>
+
+                        <ul class="dropdown-menu">
+                            <li><a href="skolefoto.html">Skolefoto</a></li>
+                            <li><a href="gymnasium.html">Gymnasium</a></li>
+                            <li><a href="boernehaver.html">Børnehaver</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li><a href="karriere.html">Elev &amp; karriere</a></li>
+                <li><a href="privatfotografering.html">Privatfotografering</a></li>
+                <li><a href="priser.html">Priser</a></li>
+                <li><a href="https://rosenfeldt.onlinebooq.dk/">Booking <span aria-hidden="true">↗</span></a></li>
+            </ul>
+
+        </nav>
+
+        <!-- Primær navigation -->
+        <div class="primary-nav">
+
+            <a href="index.html" class="logo">
+                <img src="billeder/logo.jpg" alt="">
+                <span>ROSENFELDT</span>
+            </a>
+
+            <!-- Desktop menu -->
+            <nav class="desktop-nav" aria-label="Primær navigation">
+                <ul>
+                    <li>
+                        <details class="dropdown">
+                            <summary>Erhverv</summary>
+
+                            <ul class="dropdown-menu">
+                                <li><a href="erhverv.html">Alle erhvervsydelser</a></li>
+                                <li><a href="portraetter.html">Erhvervsportrætter</a></li>
+                                <li><a href="virksomhedsfoto.html">Virksomhedsfotografi</a></li>
+                                <li><a href="reklamefoto.html">Reklamefotografi</a></li>
+                                <li><a href="film.html">Virksomhedsfilm</a></li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li><a href="cases.html">Cases</a></li>
+                    <li><a href="om-os.html">Om os</a></li>
+                    <li>
+                        <a href="kontakt.html" class="contact-button">
+                            Kontakt <span aria-hidden="true">→</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Tablet og mobil burgermenu -->
+            <details class="mobile-navigation">
+                <summary class="burger" aria-label="Hovedmenu">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </summary>
+
+                <nav class="mobile-menu" aria-label="Primær navigation">
+                    <ul>
+                        <li>
+                            <details class="dropdown">
+                                <summary>Erhverv</summary>
+
+                                <ul class="dropdown-menu">
+                                    <li><a href="erhverv.html">Alle erhvervsydelser</a></li>
+                                    <li><a href="portraetter.html">Erhvervsportrætter</a></li>
+                                    <li><a href="virksomhedsfoto.html">Virksomhedsfotografi</a></li>
+                                    <li><a href="reklamefoto.html">Reklamefotografi</a></li>
+                                    <li><a href="film.html">Virksomhedsfilm</a></li>
+                                </ul>
+                            </details>
+                        </li>
+                        <li><a href="cases.html">Cases</a></li>
+                        <li><a href="om-os.html">Om os</a></li>
+                        <li>
+                            <a href="kontakt.html" class="contact-button">
+                                Kontakt <span aria-hidden="true">→</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
     
+    <main id="main-content" tabindex="-1">
+
+        <!-- Hero Sektion -->
+        <section class="hero">
+        <div class="hero-content">
+            <p class="hero-label">
+                Fotografi &amp; film — siden 1998
+            </p>
+            <h1>
+                <span class="hero-bold">Mere end</span>
+                <span class="hero-light">et billede.</span>
+            </h1>
+            <p class="hero-description">
+                Vi indfanger mennesker, identitet og historier
+                med fotografi og film, der styrker jeres brand.
+            </p>
+            <a href="cases.html" class="hero-button">
+                Se udvalgte cases
+                <span aria-hidden="true">→</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Erhvervsfotografi -->
+    <section class="business-section">
+    <h2 class="section-title">Erhvervsfotografi</h2>
+    <div class="business-grid">
+
+        <!-- Erhvervsportrætter -->
+        <article class="business-card">
+            <a href="portraetter.html" class="business-link">
+                <div class="business-image portrait-image"></div>
+                <h3>
+                    Erhvervsportrætter
+                    <span aria-hidden="true">→</span>
+                </h3>
+            </a>
+            <p>
+                Professionelle portrætter, der indfanger
+                personlighed og styrker jeres visuelle identitet.
+            </p>
+        </article>
+
+        <!-- Virksomhedsfotografi -->
+        <article class="business-card">
+            <a href="virksomhedsfoto.html" class="business-link">
+                <div class="business-image company-image"></div>
+                <h3>
+                    Virksomhedsfotografi
+                    <span aria-hidden="true">→</span>
+                </h3>
+            </a>
+            <p>
+                Autentiske billeder af jeres virksomhed,
+                medarbejdere, kultur og arbejdsmiljø.
+            </p>
+        </article>
+
+        <!-- Reklamefotografi -->
+        <article class="business-card">
+            <a href="reklamefoto.html" class="business-link">
+                <div class="business-image advertising-image"></div>
+                <h3>
+                    Reklamefotografi
+                    <span aria-hidden="true">→</span>
+                </h3>
+            </a>
+            <p>
+                Kreative og målrettede billeder, der
+                understøtter jeres brand og markedsføring.
+            </p>
+        </article>
+
+        <!-- Film -->
+        <article class="business-card">
+            <a href="film.html" class="business-link">
+                <div class="business-image film-image"></div>
+                <h3>
+                    Film
+                    <span aria-hidden="true">→</span>
+                </h3>
+            </a>
+            <p>
+                Visuelle fortællinger, der formidler
+                jeres budskab og skaber nærvær.
+            </p>
+        </article>
+    </div>
+    </section>
+
+    <!-- Sådan gør vi -->
+    <section class="process-section">
+    <h2 class="section-title">Sådan gør vi</h2>
+
+        <div class="process-grid">
+            <!-- Midlertidig video placeholder -->
+            <div class="process-video" aria-hidden="true">
+                <div class="play-icon"></div>
+            </div>
+            <!-- Tekstindhold -->
+            <div class="process-content">
+                <h3>En stærkere<br>visuel identitet.</h3>
+                <p>
+                    kort beskrivelse af emnet. bla bla bla....
+                    <br>
+                    Massere af brødtekst.
+                    <br>
+                    Gentofte studie, fleksibel lokation. Etc.
+                </p>
+                <a href="om-os.html" class="process-link"
+               aria-label="Læs mere her om Rosenfeldt">
+                Læs mere her
+                    <span aria-hidden="true">→</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Forevig dine bedste minder -->
+    <section class="memories-section">
+        <h2 class="section-title">
+            Forevig dine bedste minder
+        </h2>
+        <div class="memories-grid">
+
+        <!-- Familiefotografering -->
+        <article class="memory-card family-image">
+            <a href="familiefotografering.html"
+               class="memory-link">
+                <h3>
+                    Familiefotografering
+                    <span aria-hidden="true">→</span>
+                </h3>
+            </a>
+        </article>
+
+        <!-- Konfirmation -->
+        <article class="memory-card confirmation-image">
+            <a href="konfirmation.html"
+               class="memory-link">
+                <h3>
+                    Konfirmation
+                    <span aria-hidden="true">→</span>
+                </h3>
+            </a>
+        </article>
+
+        <!-- Julefotografering -->
+        <article class="memory-card christmas-image">
+            <a href="julefotografering.html"
+               class="memory-link">
+                <h3>
+                    Julefotografering
+                    <span aria-hidden="true">→</span>
+                </h3>
+            </a>
+        </article>
+        </div>
+
+        <!-- Midlertidig brødtekst -->
+        <p class="memories-description">
+            Tekst om dimensioner på gymnasiet, barnedåb,
+            familiefotografering, andre højtideligheder og minder.
+            Vi specialisere os i bla. bla. bla
+        </p>
+
+    </section>
+
+    <!-- Skolefoto sektion -->
+    <section class="school-section">
+        <div class="school-grid">
+
+        <!-- Tekstindhold -->
+        <div class="school-content">
+            <h2>Skolefoto</h2>
+            <p class="school-subtitle">
+                Folkeskole / Gymnasium / Børnehave
+            </p>
+            <p class="school-description">
+                kort beskrivelse af emnet. bla bla bla
+                <br>
+                Massere af brødtekst. Mangeårs erfaring
+            </p>
+            <a href="skolefoto.html" class="school-link"
+               aria-label="Læs mere her om skolefoto">
+
+                Læs mere her
+                <span aria-hidden="true">→</span>
+            </a>
+        </div>
+
+        <!-- Billedcollage -->
+        <div class="school-gallery" aria-hidden="true">
+            <!-- Stort billede øverst -->
+            <div class="school-image school-image-large"></div>
+            <!-- Lille billede nederst til venstre -->
+            <div class="school-image school-image-left"></div>
+            <!-- Lille billede nederst til højre -->
+            <div class="school-image school-image-right"></div>
+        </div>
+
+        </div>
+    </section>
+
+    <!-- CTA SEKTION -->
+    <section class="contact-cta">
+        <div class="cta-content">
+        <h2>Har I et projekt i tankerne?</h2>
+        <p class="cta-description">
+            Lad os tage en uforpligtet snak om bla. bla.
+            bla.
+        </p>
+        <a href="kontakt.html" class="cta-button">
+            Kontakt os
+            <span aria-hidden="true">→</span>
+        </a>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+    <div class="footer-grid">
+        <!-- kolonne 1 -->
+        <div class="footer-brand">
+            <h2>ROSENFELDT FOTOGRAFI APS Est. 1998</h2>
+            <p>
+                Fotografi og film der indfanger mennesker,
+                identitet og historier.
+                <br>
+                - For virksomheder, skoler og privat.
+            </p>
+            <!-- Sociale medier -->
+            <div class="footer-socials">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/"
+                   aria-label="Rosenfeldt på Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         aria-hidden="true"
+                         focusable="false">
+                        <rect x="3" y="3"
+                              width="18" height="18"
+                              rx="5"/>
+                        <circle cx="12" cy="12" r="4"/>
+                        <circle cx="17.5" cy="6.5" r="1"
+                                fill="currentColor"
+                                stroke="none"/>
+                    </svg>
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/"
+                   aria-label="Rosenfeldt på Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         viewBox="0 0 24 24"
+                         fill="currentColor"
+                         aria-hidden="true"
+                         focusable="false">
+                        <path d="M14 22V13h3l.5-3H14V8
+                                 c0-1 .4-2 2-2h2V3
+                                 c-.5-.1-1.7-.3-3-.3
+                                 C12 2.7 10 4.5 10 8v2H7v3h3v9z"/>
+                    </svg>
+                </a>
+
+            </div>
+        </div>
+
+        <!-- kolonne 2 -->
+        <div class="footer-column">
+            <div class="footer-info">
+                <h2>Åbningstider</h2>
+                <p>
+                    Man-tors kl. 9.00-17.00
+                    <br>
+                    Fredag kl. 8.00-15.00
+                </p>
+            </div>
+            <div class="footer-info">
+                <h2>Telefontider</h2>
+                <p>
+                    Man-tors kl. 10.00-16.00
+                    <br>
+                    Fredag kl. 9.00-15.00
+                </p>
+            </div>
+        </div>
+
+        <!-- kolonne 3 -->
+        <div class="footer-column">
+            <div class="footer-info">
+                <h2>Kontakt</h2>
+                <address>
+                    <a href="tel:+4539408039">
+                        Tlf. +45 39408039
+                    </a>
+                    <br>
+                    <a href="mailto:rosenfeldt@rosenfeldt.nu">
+                        Mail: rosenfeldt@rosenfeldt.nu
+                    </a>
+                </address>
+            </div>
+            <div class="footer-info">
+                <h2>Adresse</h2>
+                <address>
+                    Grusbakken 2K, 2820 Gentofte
+                    <br>
+                    <em>DER ER FRI PARKERING!</em>
+                </address>
+            </div>
+        </div>
+
+        <!-- Kolonne 4 -->
+        <nav class="footer-column footer-navigation"
+             aria-label="Footer navigation">
+            <h2>Links</h2>
+            <ul>
+                <li>
+                    <a href="booking.html">Booking</a>
+                </li>
+
+                <li>
+                    <a href="cases.html">Cases</a>
+                </li>
+
+                <li>
+                    <a href="om-os.html">Om os</a>
+                </li>
+
+                <li>
+                    <a href="portraetter.html">
+                        Erhvervsportrætter
+                    </a>
+                </li>
+
+                <li>
+                    <a href="skolefoto.html">Skolefoto</a>
+                </li>
+
+                <li>
+                    <a href="privatfotografering.html">
+                        Privatfotografering
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Nederste del af footer -->
+    <div class="footer-bottom">
+        <div class="footer-legal">
+            <p>CVR. 39704390</p>
+            <p>&copy; 2026 ROSENFELDT.NU</p>
+        </div>
+        <a href="privatlivspolitik.html">
+            Privatlivspolitik
+        </a>
+    </div>
+</footer>
 </body>
 </html>
