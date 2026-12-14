@@ -4,6 +4,14 @@
   margin: 0;
 }
 
+/* Mixins */
+body {
+  font-family: "Jost", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  background-color: #F7F7F7;
+  color: #000000;
+}
 body img {
   width: 100%;
 }
@@ -28,41 +36,46 @@ body img {
   font-size: 4rem;
 }
 
+/*General Styling*/
+.sec-story, .sec-team, .sec-values, .sec-socials, .sec-studio {
+  padding: 2rem 5%;
+}
+
 /* Sektion 1: Vores historie*/
-.sec1 {
+.sec-story {
   display: flex;
 }
 
 /* Sektion 2: Mød teamet */
-.sec2 .grid {
+.sec-team .grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: repeat(4, 1fr);
 }
-.sec2 .grid div {
+.sec-team .grid div {
   padding: 1em;
 }
 
 /*Sektion 3: Værdier */
-.sec3 .box3 {
+.sec-values .box3 {
   display: flex;
 }
 
 /*Sektion 4: Sociale medier*/
-.sec4 .some {
+.sec-socials .some {
   display: flex;
 }
-.sec4 .some i {
+.sec-socials .some i {
   width: 24px;
   height: 24px;
 }
 
 /*Sektion 5: Studiet*/
-.sec5 .grid2 {
+.sec-studio .grid2 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: repeat(4, 1fr);
 }
-.sec5 img {
+.sec-studio img {
   padding: 1em;
 }/*# sourceMappingURL=omos.css.map */
