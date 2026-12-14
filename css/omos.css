@@ -41,6 +41,16 @@ body img {
   padding: 2rem 5%;
 }
 
+.title-line {
+  display: flex;
+  justify-content: space-between;
+}
+.title-line div {
+  background-color: #000000;
+  height: 2px;
+  width: 100%;
+}
+
 /* Sektion 1: Vores historie*/
 .sec-story {
   display: flex;

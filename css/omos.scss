@@ -49,6 +49,17 @@ body {
     padding: 2rem 5%;
 }
 
+.title-line {
+    display: flex;
+    justify-content: space-between;
+
+    div {
+        background-color: $black;
+        height: 2px;
+        width: 100%;
+    }
+}
+
 /* Sektion 1: Vores historie*/
 
 .sec-story {
