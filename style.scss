@@ -419,6 +419,49 @@ summary {
     right: 0;
 }
 
+.about-dropdown {
+    position: relative;
+
+    .about-nav-link {
+        display: flex;
+        align-items: center;
+        gap: $space-8;
+        min-height: $button-height;
+
+        &::after {
+            content: "";
+            width: 8px;
+            height: 8px;
+            flex-shrink: 0;
+            border-right: 2px solid $black;
+            border-bottom: 2px solid $black;
+            transform: rotate(45deg);
+        }
+    }
+
+    .dropdown-menu {
+        display: none;
+    }
+
+    &:hover,
+    &:focus-within {
+
+        .dropdown-menu {
+            display: block;
+        }
+
+        .about-nav-link {
+            text-decoration: underline;
+            text-underline-offset: 4px;
+
+            &::after {
+                transform: rotate(225deg);
+            }
+        }
+    }
+}
+
+
 .main-nav .contact-button {
     display: inline-flex;
     align-items: center;
@@ -1476,5 +1519,161 @@ summary {
 
         background-size: cover;
         background-position: center;
+    }
+}
+/* Om os – Anna */
+
+.about-page {
+
+    font-size: $font-body;
+    line-height: 1.5;
+
+    main {
+
+        * {
+            margin: 0;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: $weight-bold;
+            line-height: 1.5;
+            text-transform: none;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: $weight-bold;
+            line-height: 1.5;
+        }
+
+        h3 {
+            font-size: 1.17rem;
+            font-weight: $weight-bold;
+            line-height: 1.5;
+        }
+
+        p {
+            font-size: inherit;
+            line-height: 1.5;
+            max-width: none;
+        }
+
+        img {
+            display: inline;
+            width: 100%;
+        }
+    }
+
+    /* Hero billede */
+
+    .hero {
+        display: flex;
+        align-items: normal;
+        min-height: 0;
+        padding: 0;
+        background: none;
+        color: $black;
+
+        img {
+            max-width: 100%;
+            aspect-ratio: 16 / 4;
+            object-fit: cover;
+        }
+
+        .overlay {
+            position: absolute;
+            padding: $space-80;
+        }
+
+        .title {
+            font-size: 5rem;
+            font-weight: $weight-regular;
+        }
+
+        .subtitle {
+            font-size: 4rem;
+            font-weight: $weight-regular;
+        }
+    }
+
+    /* General Styling */
+
+    .sec-story,
+    .sec-team,
+    .sec-values,
+    .sec-socials,
+    .sec-studio {
+        padding: $space-32 5%;
+    }
+
+    .title-line {
+        display: flex;
+        justify-content: space-between;
+
+        div {
+            background-color: $black;
+            height: 2px;
+            width: 100%;
+        }
+    }
+
+    /* Sektion 1: Vores historie */
+
+    .sec-story {
+        display: flex;
+    }
+
+    /* Sektion 2: Mød teamet */
+
+    .sec-team {
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(4, 1fr);
+
+            div {
+                padding: 1em;
+            }
+        }
+    }
+
+    /* Sektion 3: Værdier */
+
+    .sec-values {
+
+        .box3 {
+            display: flex;
+        }
+    }
+
+    /* Sektion 4: Sociale medier */
+
+    .sec-socials {
+
+        .some {
+            display: flex;
+
+            i {
+                width: 24px;
+                height: 24px;
+            }
+        }
+    }
+
+    /* Sektion 5: Studiet */
+
+    .sec-studio {
+
+        .grid2 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(4, 1fr);
+        }
+
+        img {
+            padding: 1em;
+        }
     }
 }
