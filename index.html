@@ -18,97 +18,216 @@
 
     <header class="site-header">
 
-        <!-- Sekundær navigation -->
-        <nav class="secondary-nav" aria-label="Sekundær navigation">
-            <ul>
-                <li>
-                    <details class="dropdown">
-                        <summary>Skoler &amp; institutioner</summary>
+    <nav class="main-nav" aria-label="Hovednavigation">
 
-                        <ul class="dropdown-menu">
-                            <li><a href="skolefoto.html">Skolefoto</a></li>
-                            <li><a href="gymnasium.html">Gymnasium</a></li>
-                            <li><a href="boernehaver.html">Børnehaver</a></li>
-                        </ul>
-                    </details>
-                </li>
-                <li><a href="karriere.html">Elev &amp; karriere</a></li>
-                <li><a href="privatfotografering.html">Privatfotografering</a></li>
-                <li><a href="priser.html">Priser</a></li>
-                <li><a href="https://rosenfeldt.onlinebooq.dk/">Booking <span aria-hidden="true">↗</span></a></li>
-            </ul>
+        <!-- Logo -->
 
-        </nav>
+        <a href="index.html" class="logo">
+            <img src="billeder/logo.jpg" alt="">
+            <span>ROSENFELDT</span>
+        </a>
 
-        <!-- Primær navigation -->
-        <div class="primary-nav">
+        <!-- Desktop navigation -->
 
-            <a href="index.html" class="logo">
-                <img src="billeder/logo.jpg" alt="">
-                <span>ROSENFELDT</span>
-            </a>
+        <ul class="nav-links">
 
-            <!-- Desktop menu -->
-            <nav class="desktop-nav" aria-label="Primær navigation">
-                <ul>
-                    <li>
-                        <details class="dropdown">
-                            <summary>Erhverv</summary>
+            <!-- Erhverv -->
 
-                            <ul class="dropdown-menu">
-                                <li><a href="erhverv.html">Alle erhvervsydelser</a></li>
-                                <li><a href="portraetter.html">Erhvervsportrætter</a></li>
-                                <li><a href="virksomhedsfoto.html">Virksomhedsfotografi</a></li>
-                                <li><a href="reklamefoto.html">Reklamefotografi</a></li>
-                                <li><a href="film.html">Virksomhedsfilm</a></li>
-                            </ul>
-                        </details>
-                    </li>
-                    <li><a href="cases.html">Cases</a></li>
-                    <li><a href="om-os.html">Om os</a></li>
-                    <li>
-                        <a href="kontakt.html" class="contact-button">
-                            Kontakt <span aria-hidden="true">→</span>
-                        </a>
-                    </li>
-                </ul>
-            </nav>
+            <li>
+                <details class="dropdown">
+                    <summary>Erhverv</summary>
 
-            <!-- Tablet og mobil burgermenu -->
-            <details class="mobile-navigation">
-                <summary class="burger" aria-label="Hovedmenu">
-                    <span aria-hidden="true"></span>
-                    <span aria-hidden="true"></span>
-                    <span aria-hidden="true"></span>
-                </summary>
-
-                <nav class="mobile-menu" aria-label="Primær navigation">
-                    <ul>
+                    <ul class="dropdown-menu">
                         <li>
-                            <details class="dropdown">
-                                <summary>Erhverv</summary>
-
-                                <ul class="dropdown-menu">
-                                    <li><a href="erhverv.html">Alle erhvervsydelser</a></li>
-                                    <li><a href="portraetter.html">Erhvervsportrætter</a></li>
-                                    <li><a href="virksomhedsfoto.html">Virksomhedsfotografi</a></li>
-                                    <li><a href="reklamefoto.html">Reklamefotografi</a></li>
-                                    <li><a href="film.html">Virksomhedsfilm</a></li>
-                                </ul>
-                            </details>
+                            <a href="erhvervsportraetter.html">
+                                Erhvervsportrætter
+                            </a>
                         </li>
-                        <li><a href="cases.html">Cases</a></li>
-                        <li><a href="om-os.html">Om os</a></li>
+
                         <li>
-                            <a href="kontakt.html" class="contact-button">
-                                Kontakt <span aria-hidden="true">→</span>
+                            <a href="virksomhedsfotografi.html">
+                                Virksomhedsfotografi
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="reklamefoto-video.html">
+                                Reklamefoto &amp; video
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="cases.html">Cases</a>
+                        </li>
+                    </ul>
+                </details>
+            </li>
+
+            <!-- Skole og institutioner -->
+
+            <li>
+                <details class="dropdown">
+                    <summary>Skole &amp; institutioner</summary>
+
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a href="skolefoto.html">Skolefoto</a>
+                        </li>
+
+                        <li>
+                            <a href="gymnasium.html">Gymnasium</a>
+                        </li>
+
+                        <li>
+                            <a href="boernehaver.html">Børnehaver</a>
+                        </li>
+                    </ul>
+                </details>
+            </li>
+
+            <!-- Familiefoto -->
+
+            <li>
+                <a href="familiefoto.html">Familiefoto</a>
+            </li>
+
+            <!-- Om os -->
+
+            <li class="nav-right">
+                <details class="dropdown">
+                    <summary>Om os</summary>
+
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a href="se-studiet.html">Se studiet</a>
+                        </li>
+
+                        <li>
+                            <a href="elev-karriere.html">
+                                Elev &amp; karriere
                             </a>
                         </li>
                     </ul>
-                </nav>
-            </details>
-        </div>
-    </header>
+                </details>
+            </li>
+
+            <!-- Priser -->
+
+            <li>
+                <a href="priser.html">Priser</a>
+            </li>
+
+            <!-- Kontakt og booking -->
+
+            <li>
+                <a href="kontakt.html" class="contact-button">
+                    Kontakt &amp; book
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- Mobilnavigation -->
+
+        <details class="mobile-navigation">
+
+            <summary class="burger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </summary>
+
+            <ul class="mobile-menu">
+
+                <li>
+                    <details class="dropdown">
+                        <summary>Erhverv</summary>
+
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="erhvervsportraetter.html">
+                                    Erhvervsportrætter
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="virksomhedsfotografi.html">
+                                    Virksomhedsfotografi
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="reklamefoto-video.html">
+                                    Reklamefoto &amp; video
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="cases.html">Cases</a>
+                            </li>
+                        </ul>
+                    </details>
+                </li>
+
+                <li>
+                    <details class="dropdown">
+                        <summary>Skole &amp; institutioner</summary>
+
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="skolefoto.html">Skolefoto</a>
+                            </li>
+
+                            <li>
+                                <a href="gymnasium.html">Gymnasium</a>
+                            </li>
+
+                            <li>
+                                <a href="boernehaver.html">Børnehaver</a>
+                            </li>
+                        </ul>
+                    </details>
+                </li>
+
+                <li>
+                    <a href="familiefoto.html">Familiefoto</a>
+                </li>
+
+                <li>
+                    <details class="dropdown">
+                        <summary>Om os</summary>
+
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="se-studiet.html">Se studiet</a>
+                            </li>
+
+                            <li>
+                                <a href="elev-karriere.html">
+                                    Elev &amp; karriere
+                                </a>
+                            </li>
+                        </ul>
+                    </details>
+                </li>
+
+                <li>
+                    <a href="priser.html">Priser</a>
+                </li>
+
+                <li>
+                    <a href="kontakt.html" class="contact-button">
+                        Kontakt &amp; book
+                    </a>
+                </li>
+
+            </ul>
+
+        </details>
+
+    </nav>
+
+</header>
     
     <main id="main-content" tabindex="-1">
 
@@ -134,100 +253,129 @@
     </section>
 
     <!-- Erhvervsfotografi -->
-    <section class="business-section">
+<section class="business-section">
+
     <h2 class="section-title">Erhvervsfotografi</h2>
+
     <div class="business-grid">
 
         <!-- Erhvervsportrætter -->
         <article class="business-card">
             <a href="portraetter.html" class="business-link">
+
                 <div class="business-image portrait-image"></div>
-                <h3>
-                    Erhvervsportrætter
-                    <span aria-hidden="true">→</span>
-                </h3>
+
+                <div class="business-text">
+                    <h3>
+                        Erhvervsportrætter
+                        <span aria-hidden="true">→</span>
+                    </h3>
+                    <p>
+                        Professionelle portrætter, der indfanger
+                        personlighed og styrker jeres visuelle identitet.
+                    </p>
+                </div>
+
             </a>
-            <p>
-                Professionelle portrætter, der indfanger
-                personlighed og styrker jeres visuelle identitet.
-            </p>
         </article>
 
         <!-- Virksomhedsfotografi -->
         <article class="business-card">
             <a href="virksomhedsfoto.html" class="business-link">
+
                 <div class="business-image company-image"></div>
-                <h3>
-                    Virksomhedsfotografi
-                    <span aria-hidden="true">→</span>
-                </h3>
+
+                <div class="business-text">
+                        <h3>Virksomheds&shy;fotografi&nbsp;<span aria-hidden="true">→</span></h3>
+                    <p>
+                        Autentiske billeder af jeres virksomhed,
+                        medarbejdere, kultur og arbejdsmiljø.
+                    </p>
+                </div>
+
             </a>
-            <p>
-                Autentiske billeder af jeres virksomhed,
-                medarbejdere, kultur og arbejdsmiljø.
-            </p>
         </article>
 
         <!-- Reklamefotografi -->
         <article class="business-card">
             <a href="reklamefoto.html" class="business-link">
+
                 <div class="business-image advertising-image"></div>
-                <h3>
-                    Reklamefotografi
-                    <span aria-hidden="true">→</span>
-                </h3>
+
+                <div class="business-text">
+                    <h3>
+                        Reklamefoto &amp; video
+                        <span aria-hidden="true">→</span>
+                    </h3>
+                    <p>
+                        Kreative og målrettede billeder, der
+                        understøtter jeres brand og markedsføring.
+                    </p>
+                </div>
+
             </a>
-            <p>
-                Kreative og målrettede billeder, der
-                understøtter jeres brand og markedsføring.
-            </p>
         </article>
 
-        <!-- Film -->
+        <!-- cases -->
         <article class="business-card">
             <a href="film.html" class="business-link">
+
                 <div class="business-image film-image"></div>
-                <h3>
-                    Film
-                    <span aria-hidden="true">→</span>
-                </h3>
+
+                <div class="business-text">
+                    <h3>
+                        Cases
+                        <span aria-hidden="true">→</span>
+                    </h3>
+                    <p>
+                        Visuelle fortællinger, der formidler
+                        jeres budskab og skaber nærvær.
+                    </p>
+                </div>
+
             </a>
-            <p>
-                Visuelle fortællinger, der formidler
-                jeres budskab og skaber nærvær.
-            </p>
         </article>
+
     </div>
-    </section>
 
-    <!-- Sådan gør vi -->
-    <section class="process-section">
-    <h2 class="section-title">Sådan gør vi</h2>
+</section>
+<!-- Skolefoto sektion -->
+    <section class="school-section">
+        <div class="school-grid">
 
-        <div class="process-grid">
-            <!-- Midlertidig video placeholder -->
-            <div class="process-video" aria-hidden="true">
-                <div class="play-icon"></div>
-            </div>
-            <!-- Tekstindhold -->
-            <div class="process-content">
-                <h3>En stærkere<br>visuel identitet.</h3>
-                <p>
-                    kort beskrivelse af emnet. bla bla bla....
-                    <br>
-                    Massere af brødtekst.
-                    <br>
-                    Gentofte studie, fleksibel lokation. Etc.
-                </p>
-                <a href="om-os.html" class="process-link"
-               aria-label="Læs mere her om Rosenfeldt">
+        <!-- Tekstindhold -->
+        <div class="school-content">
+            <h2>Skolefoto</h2>
+            <p class="school-subtitle">
+                Folkeskole / Gymnasium / Børnehave
+            </p>
+            <p class="school-description">
+                kort beskrivelse af emnet. bla bla bla
+                <br>
+                Massere af brødtekst. Mangeårs erfaring
+            </p>
+            <a href="skolefoto.html" class="school-link"
+               aria-label="Læs mere her om skolefoto">
+
                 Læs mere her
-                    <span aria-hidden="true">→</span>
-                </a>
-            </div>
+                <span aria-hidden="true">→</span>
+            </a>
+        </div>
+
+        <!-- Billedcollage -->
+        <div class="school-gallery" aria-hidden="true">
+            <!-- Stort billede øverst -->
+            <div class="school-image school-image-large"></div>
+            <!-- Lille billede nederst til venstre -->
+            <div class="school-image school-image-left"></div>
+            <!-- Lille billede nederst til højre -->
+            <div class="school-image school-image-right"></div>
+        </div>
 
         </div>
     </section>
+
+    
 
     <!-- Forevig dine bedste minder -->
     <section class="memories-section">
@@ -278,42 +426,35 @@
         </p>
 
     </section>
+<!-- Sådan gør vi -->
+    <section class="process-section">
+    <h2 class="section-title">Sådan gør vi</h2>
 
-    <!-- Skolefoto sektion -->
-    <section class="school-section">
-        <div class="school-grid">
-
-        <!-- Tekstindhold -->
-        <div class="school-content">
-            <h2>Skolefoto</h2>
-            <p class="school-subtitle">
-                Folkeskole / Gymnasium / Børnehave
-            </p>
-            <p class="school-description">
-                kort beskrivelse af emnet. bla bla bla
-                <br>
-                Massere af brødtekst. Mangeårs erfaring
-            </p>
-            <a href="skolefoto.html" class="school-link"
-               aria-label="Læs mere her om skolefoto">
-
+        <div class="process-grid">
+            <!-- Midlertidig video placeholder -->
+            <div class="process-video" aria-hidden="true">
+                <div class="play-icon"></div>
+            </div>
+            <!-- Tekstindhold -->
+            <div class="process-content">
+                <h3>En stærkere<br>visuel identitet.</h3>
+                <p>
+                    kort beskrivelse af emnet. bla bla bla....
+                    <br>
+                    Massere af brødtekst.
+                    <br>
+                    Gentofte studie, fleksibel lokation. Etc.
+                </p>
+                <a href="om-os.html" class="process-link"
+               aria-label="Læs mere her om Rosenfeldt">
                 Læs mere her
-                <span aria-hidden="true">→</span>
-            </a>
-        </div>
-
-        <!-- Billedcollage -->
-        <div class="school-gallery" aria-hidden="true">
-            <!-- Stort billede øverst -->
-            <div class="school-image school-image-large"></div>
-            <!-- Lille billede nederst til venstre -->
-            <div class="school-image school-image-left"></div>
-            <!-- Lille billede nederst til højre -->
-            <div class="school-image school-image-right"></div>
-        </div>
+                    <span aria-hidden="true">→</span>
+                </a>
+            </div>
 
         </div>
     </section>
+    
 
     <!-- CTA SEKTION -->
     <section class="contact-cta">
@@ -463,8 +604,6 @@
             </ul>
         </nav>
     </div>
-
-    <!-- Nederste del af footer -->
     <div class="footer-bottom">
         <div class="footer-legal">
             <p>CVR. 39704390</p>
