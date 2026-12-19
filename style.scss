@@ -1677,3 +1677,64 @@ summary {
         }
     }
 }
+
+
+/* Cases - Nina */
+
+.cases {
+
+    font-size: $font-body;
+    line-height: 1.5;
+
+    main {
+
+        * {
+            margin: 0;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: $weight-bold;
+            line-height: 1.5;
+            text-transform: none;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: $weight-bold;
+            line-height: 1.5;
+        }
+
+        h3 {
+            font-size: 1.17rem;
+            font-weight: $weight-bold;
+            line-height: 1.5;
+        }
+
+        p {
+            font-size: inherit;
+            line-height: 1.5;
+            max-width: none;
+        }
+
+        img {
+            display: inline;
+            width: 100%;
+        }
+    }
+
+    .hero-cases {
+        display: flex;
+        align-items: normal;
+        min-height: 0;
+        padding: 0;
+        background: none;
+
+
+    }
+
+
+
+
+
+}
