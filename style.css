@@ -1425,8 +1425,30 @@ h1 {
   padding: 5rem;
 }
 .cases main {
-  /* Bodenhoff case1 */
+  /* bodenhoff case */
 }
-.cases main .grid-case1 {
-  grid-template-columns: repeat(4, 1 fr);
+.cases main .section-case-eks h2 {
+  padding: 16px 16px 64px 64px;
+}
+.cases main .section-case-eks p {
+  line-height: 1.6;
+  padding: 8px 8px 16px 64px;
+}
+.cases main .section-case-eks .grid4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  gap: 0;
+  box-sizing: border-box;
+  margin: 0;
+}
+.cases main .section-case-eks img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+.cases main {
+  /*section portrætter*/
 }/*# sourceMappingURL=style.css.map */
