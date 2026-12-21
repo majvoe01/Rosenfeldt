@@ -1385,4 +1385,48 @@ h1 {
 }
 .about-page .sec-studio img {
   padding: 1em;
+}
+
+/* Cases - Nina */
+.cases {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.cases main * {
+  margin: 0;
+}
+.cases main {
+  /* hero sektion cases */
+}
+.cases main .hero-cases {
+  display: flex;
+  align-items: normal;
+  min-height: 0;
+  padding: 0;
+  background: none;
+}
+.cases main .hero-cases img {
+  max-width: 100%;
+  aspect-ratio: 16/6;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+  justify-content: center;
+  -o-object-position: right;
+     object-position: right;
+  width: 100vw;
+  height: 50vh;
+}
+.cases main .hero-cases h1, .cases main .hero-cases .hero-label {
+  color: #fff;
+}
+.cases main .hero-cases .overlay {
+  position: absolute;
+  padding: 5rem;
+}
+.cases main {
+  /* Bodenhoff case1 */
+}
+.cases main .grid-case1 {
+  grid-template-columns: repeat(4, 1 fr);
 }/*# sourceMappingURL=style.css.map */

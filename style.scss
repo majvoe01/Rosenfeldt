@@ -1692,37 +1692,9 @@ summary {
             margin: 0;
         }
 
-        h1 {
-            font-size: 2rem;
-            font-weight: $weight-bold;
-            line-height: 1.5;
-            text-transform: none;
-        }
 
-        h2 {
-            font-size: 1.5rem;
-            font-weight: $weight-bold;
-            line-height: 1.5;
-        }
 
-        h3 {
-            font-size: 1.17rem;
-            font-weight: $weight-bold;
-            line-height: 1.5;
-        }
-
-        p {
-            font-size: inherit;
-            line-height: 1.5;
-            max-width: none;
-        }
-
-        img {
-            display: inline;
-            width: 100%;
-        }
-    }
-
+/* hero sektion cases */
     .hero-cases {
         display: flex;
         align-items: normal;
@@ -1730,11 +1702,41 @@ summary {
         padding: 0;
         background: none;
 
+        img {
+            max-width: 100%;
+            aspect-ratio: 16 / 6;
+            object-fit: cover;
+            display: block;
+            justify-content: center;
+            object-position: right;
+            width: 100vw;
+            height: 50vh;
+            
+        }
 
+        h1, .hero-label {
+            color: #fff;
+        }
+
+
+        .overlay {
+            position: absolute;
+            padding: $space-80;
+        
+        }
+           
+        
     }
 
 
+/* Bodenhoff case1 */
+
+.grid-case1 {
+
+    grid-template-columns: repeat(4, 1 fr);
+
+}
 
 
-
+}
 }
