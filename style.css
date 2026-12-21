@@ -1487,4 +1487,26 @@ h1 {
   -o-object-fit: cover;
      object-fit: cover;
   display: block;
+}
+.cases main {
+  /*section custom*/
+}
+.cases main .section-custom h2 {
+  padding: 0 64px 16px 64px;
+}
+.cases main .section-custom p {
+  padding: 0 64px 16px 64px;
+}
+.cases main .section-custom .container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 0 64px 80px 0px;
+  grid-row: span 2;
+}
+.cases main .section-custom img {
+  max-width: 80%;
+  max-height: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
 }/*# sourceMappingURL=style.css.map */
