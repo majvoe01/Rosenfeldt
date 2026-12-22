@@ -1696,11 +1696,18 @@ summary {
 
 /* hero sektion cases */
     .hero-cases {
+
+        position: relative;
         display: flex;
-        align-items: normal;
-        min-height: 0;
-        padding: 0;
-        background: none;
+        align-items: center; // Centrerer teksten lodret (i stedet for normal)
+        min-height: 60vh;    // Giver containeren en synlig højde
+        background-image:
+            linear-gradient(rgb(0 0 0 / 55%), rgb(0 0 0 / 55%)),
+            url("/billeder/Unknown.webp");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        color: #fff;
        
 
 
@@ -1724,7 +1731,7 @@ summary {
 
         .overlay {
             position: absolute;
-            padding: $space-80;
+            padding: $space-40;
         
         }
     }
@@ -1796,8 +1803,9 @@ summary {
             .container {
                 display: grid;
                 grid-template-columns: repeat(3, 1fr);
-                grid-auto-rows: 300px;
+                grid-auto-rows: 12rem;
                 padding: 0 64px 80px 64px;
+                aspect-ratio: 16 / 4;
                 
                 &__item {
                     overflow: hidden;
@@ -1813,9 +1821,9 @@ summary {
                     height: 100%;
                     object-fit: cover;
                     display: block;
+
                 
                 }
-
 
                 
 
@@ -1860,14 +1868,128 @@ summary {
 
         
                     
-        
+        /*responsiv cases*/
+
 
 
 
             }
 
+    @media (min-width: $large-desktop) {
+
+        h1 {
+            font-size: $font-h1-large;
+    }
+    h2,
+    .section-title {
+        font-size: $font-h2-large;
+    }
+    .hero-cases {
+        min-height: 50rem;
+        padding: $section-desktop $page-desktop;
+        background-position: 65% center;
+        background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0, 0, 0, 0.5)), url(/billeder/Unknown.webp);
+
+    }
+}
+
+
+
+
+@media (max-width: $mobile) {
+    h1 {
+        font-size: $font-h1-mobile;
+    }
+    h2,
+    .section-title {
+        font-size: $font-h2-mobile;
+    }
+    .hero-cases {
+        min-height: 30rem;
+        padding: $section-mobile $page-mobile;
+        background-position: 65% center;
+        background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0, 0, 0, 0.5)), url(/billeder/Unknown.webp);
+        
+        }
+        .hero-label {
+            letter-spacing: 0.03em;
+            &::after {
+                display: none;
+                
+            }
+        }
+        .hero-bold,
+        .hero-light {
+            font-size: $font-h1-mobile;
+        }
+
+        
+        .hero-description {
+            font-size: $font-body;
+        }
+
+        .overlay {
+            
+            padding: $section-mobile $page-mobile;
+           
+        }
+
+          .container {
+            grid-auto-rows: 100px;
+        }
+
+       
+
+    }
+
+
+
     
-}
+
+
+@media (max-width: $small-mobile) {
+    h1 {
+        font-size: $font-h1-small-mobile;
+    }
+    h2,
+    .section-title {
+        font-size: $font-h2-mobile;
+    }
+
+    .hero-cases {
+        min-height: 30rem;
+        padding: $section-mobile $page-small-mobile;
+        background-position: 65% center;
+        background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0, 0, 0, 0.5)), url(/billeder/Unknown.webp);
+        
+        }
+        .hero-label {
+            letter-spacing: 0.03em;
+            &::after {
+                display: none;
+                
+            }
+        }
+        .hero-bold,
+        .hero-light {
+            font-size: 1.5rem;
+        }
+
+        
+        .hero-description {
+            font-size: $font-body;
+        }
+
+        .overlay {
+            padding: $section-mobile $page-mobile;
+           
+        }
+
+        .container {
+            grid-auto-rows: 100px;
+        }
 }
 
 
+}
+}
