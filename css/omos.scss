@@ -49,15 +49,31 @@ body {
     padding: 2rem 5%;
 }
 
-.title-line {
+.section-title {
     display: flex;
-    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
 
-    div {
-        background-color: $black;
-        height: 2px;
-        width: 100%;
+    &::after {
+        content: "";
+        flex: 1;
+        height: 1.5px;
+        background-color: $dark-grey;
     }
+}
+
+/* Brødtekst */
+
+.sec-story p, .sec-values p {
+    margin: 0 0 24px;
+    color: $dark-grey;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.sec-team p {
+    color: $dark-grey;
+    font-size: 1rem;
 }
 
 /* Sektion 1: Vores historie*/
