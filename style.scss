@@ -1529,34 +1529,31 @@ summary {
     line-height: 1.5;
 
     main {
+        
+        /* General Styling */
 
         * {
+            box-sizing: border-box;
             margin: 0;
         }
 
+        .sec-story, .sec-team, .sec-values, {
+            padding: $space-64;
+        }
+
+        h1, h3 {
+            font-size: $font-h1;
+            font-weight: $weight-extrabold;
+            line-height: $line-h1;
+        }
+
         h1 {
-            font-size: 2rem;
-            font-weight: $weight-bold;
-            line-height: 1.5;
             text-transform: none;
         }
 
-        h2 {
-            font-size: 1.5rem;
-            font-weight: $weight-bold;
-            line-height: 1.5;
-        }
-
-        h3 {
-            font-size: 1.17rem;
-            font-weight: $weight-bold;
-            line-height: 1.5;
-        }
-
         p {
-            font-size: inherit;
-            line-height: 1.5;
-            max-width: none;
+            font-size: $font-body;
+            line-height: $line-body;
         }
 
         img {
@@ -1587,24 +1584,14 @@ summary {
         }
 
         .title {
-            font-size: 5rem;
-            font-weight: $weight-regular;
+            font-size: $font-h1;
+            font-weight: $weight-extrabold;
         }
 
         .subtitle {
-            font-size: 4rem;
-            font-weight: $weight-regular;
+            font-size: $font-h1;
+            font-weight: $weight-light;
         }
-    }
-
-    /* General Styling */
-
-    .sec-story,
-    .sec-team,
-    .sec-values,
-    .sec-socials,
-    .sec-studio {
-        padding: $space-32 5%;
     }
 
     .title-line {
@@ -1621,12 +1608,15 @@ summary {
     /* Sektion 1: Vores historie */
 
     .sec-story {
-        display: flex;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
     }
 
     /* Sektion 2: Mød teamet */
 
     .sec-team {
+
+        background-color: white;
 
         .grid {
             display: grid;
@@ -1642,38 +1632,9 @@ summary {
     /* Sektion 3: Værdier */
 
     .sec-values {
-
         .box3 {
-            display: flex;
-        }
-    }
-
-    /* Sektion 4: Sociale medier */
-
-    .sec-socials {
-
-        .some {
-            display: flex;
-
-            i {
-                width: 24px;
-                height: 24px;
-            }
-        }
-    }
-
-    /* Sektion 5: Studiet */
-
-    .sec-studio {
-
-        .grid2 {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            grid-template-rows: repeat(4, 1fr);
-        }
-
-        img {
-            padding: 1em;
+             display: grid;
+            grid-template-columns: repeat(2, 1fr);
         }
     }
 }

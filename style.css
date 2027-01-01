@@ -1266,29 +1266,27 @@ h1 {
   font-size: 1rem;
   line-height: 1.5;
 }
+.about-page main {
+  /* General Styling */
+}
 .about-page main * {
+  box-sizing: border-box;
   margin: 0;
 }
+.about-page main .sec-story, .about-page main .sec-team, .about-page main .sec-values {
+  padding: 4rem;
+}
+.about-page main h1, .about-page main h3 {
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
 .about-page main h1 {
-  font-size: 2rem;
-  font-weight: 700;
-  line-height: 1.5;
   text-transform: none;
 }
-.about-page main h2 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  line-height: 1.5;
-}
-.about-page main h3 {
-  font-size: 1.17rem;
-  font-weight: 700;
-  line-height: 1.5;
-}
 .about-page main p {
-  font-size: inherit;
-  line-height: 1.5;
-  max-width: none;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 .about-page main img {
   display: inline;
@@ -1316,22 +1314,12 @@ h1 {
   padding: 5rem;
 }
 .about-page .hero .title {
-  font-size: 5rem;
-  font-weight: 400;
+  font-size: 4rem;
+  font-weight: 800;
 }
 .about-page .hero .subtitle {
   font-size: 4rem;
-  font-weight: 400;
-}
-.about-page {
-  /* General Styling */
-}
-.about-page .sec-story,
-.about-page .sec-team,
-.about-page .sec-values,
-.about-page .sec-socials,
-.about-page .sec-studio {
-  padding: 2rem 5%;
+  font-weight: 300;
 }
 .about-page .title-line {
   display: flex;
@@ -1346,10 +1334,14 @@ h1 {
   /* Sektion 1: Vores historie */
 }
 .about-page .sec-story {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
 }
 .about-page {
   /* Sektion 2: Mød teamet */
+}
+.about-page .sec-team {
+  background-color: white;
 }
 .about-page .sec-team .grid {
   display: grid;
@@ -1363,26 +1355,6 @@ h1 {
   /* Sektion 3: Værdier */
 }
 .about-page .sec-values .box3 {
-  display: flex;
-}
-.about-page {
-  /* Sektion 4: Sociale medier */
-}
-.about-page .sec-socials .some {
-  display: flex;
-}
-.about-page .sec-socials .some i {
-  width: 24px;
-  height: 24px;
-}
-.about-page {
-  /* Sektion 5: Studiet */
-}
-.about-page .sec-studio .grid2 {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  grid-template-rows: repeat(4, 1fr);
-}
-.about-page .sec-studio img {
-  padding: 1em;
+  grid-template-columns: repeat(2, 1fr);
 }/*# sourceMappingURL=style.css.map */
