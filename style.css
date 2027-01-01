@@ -1280,6 +1280,8 @@ h1 {
   font-size: 4rem;
   font-weight: 800;
   line-height: 1.1;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
 }
 .about-page main h1 {
   text-transform: none;
@@ -1287,6 +1289,9 @@ h1 {
 .about-page main p {
   font-size: 1rem;
   line-height: 1.6;
+}
+.about-page main .section-title {
+  padding-bottom: 2rem;
 }
 .about-page main img {
   display: inline;
@@ -1321,21 +1326,22 @@ h1 {
   font-size: 4rem;
   font-weight: 300;
 }
-.about-page .title-line {
-  display: flex;
-  justify-content: space-between;
-}
-.about-page .title-line div {
-  background-color: #000000;
-  height: 2px;
-  width: 100%;
-}
 .about-page {
-  /* Sektion 1: Vores historie */
+  /* Sektion 1: Vores historie og sektion 3: Værdier */
 }
-.about-page .sec-story {
+.about-page .sec-story, .about-page .box3 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
+}
+.about-page .sec-story p, .about-page .box3 p {
+  padding-bottom: 1rem;
+}
+.about-page .sec-story img, .about-page .box3 img {
+  aspect-ratio: 3/2;
+  -o-object-fit: cover;
+     object-fit: cover;
+  padding-bottom: 0.5rem;
+  padding-left: 50px;
 }
 .about-page {
   /* Sektion 2: Mød teamet */
@@ -1351,10 +1357,19 @@ h1 {
 .about-page .sec-team .grid div {
   padding: 1em;
 }
-.about-page {
-  /* Sektion 3: Værdier */
-}
-.about-page .sec-values .box3 {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+@media (max-width: 64rem) {
+  .about-page .sec-story, .about-page .sec-team, .about-page .sec-values {
+    padding: 4rem;
+  }
+  .about-page h1, .about-page h3 {
+    font-size: 3rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  .about-page h2 {
+    font-size: 1.75rem;
+  }
+  .about-page .section-title {
+    padding-bottom: 1.5rem;
+  }
 }/*# sourceMappingURL=style.css.map */
