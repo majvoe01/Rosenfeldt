@@ -1570,31 +1570,31 @@ summary {
 
     /* Hero billede */
 
-    .hero {
+    .hero-omos {
         display: flex;
-        align-items: normal;
-        min-height: 0;
-        padding: 0;
-        background: none;
-        color: $black;
+        align-items: center;
+        min-height: 60vh;
 
-        img {
-            max-width: 100%;
-            aspect-ratio: 16 / 4;
-            object-fit: cover;
-        }
+        background-image:
+            linear-gradient(to right, rgba(247, 247, 247, 0.9), rgba(247, 247, 247, 0) 50%),
+            url("billeder/hero-billede.jpg");
+
+        background-size: cover, 100%;
+        background-position: center;
 
         .overlay {
             position: absolute;
             padding: $space-80;
+            color: $black;
         }
 
-        .title {
+        .hero-bold {
             font-size: $font-h1;
             font-weight: $weight-extrabold;
+            line-height: 1;
         }
 
-        .subtitle {
+        .hero-light {
             font-size: $font-h1;
             font-weight: $weight-light;
         }
@@ -1609,6 +1609,9 @@ summary {
 
     .sec-story p, .box3 p {
         padding-bottom: $space-16;
+        padding-right: 50px;
+        max-width: none;
+
     }
 
     .sec-story img, .box3 img {

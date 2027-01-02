@@ -1300,29 +1300,25 @@ h1 {
 .about-page {
   /* Hero billede */
 }
-.about-page .hero {
+.about-page .hero-omos {
   display: flex;
-  align-items: normal;
-  min-height: 0;
-  padding: 0;
-  background: none;
-  color: #000000;
+  align-items: center;
+  min-height: 60vh;
+  background-image: linear-gradient(to right, rgba(247, 247, 247, 0.9), rgba(247, 247, 247, 0) 50%), url("billeder/hero-billede.jpg");
+  background-size: cover, 100%;
+  background-position: center;
 }
-.about-page .hero img {
-  max-width: 100%;
-  aspect-ratio: 16/4;
-  -o-object-fit: cover;
-     object-fit: cover;
-}
-.about-page .hero .overlay {
+.about-page .hero-omos .overlay {
   position: absolute;
   padding: 5rem;
+  color: #000000;
 }
-.about-page .hero .title {
+.about-page .hero-omos .hero-bold {
   font-size: 4rem;
   font-weight: 800;
+  line-height: 1;
 }
-.about-page .hero .subtitle {
+.about-page .hero-omos .hero-light {
   font-size: 4rem;
   font-weight: 300;
 }
@@ -1335,6 +1331,8 @@ h1 {
 }
 .about-page .sec-story p, .about-page .box3 p {
   padding-bottom: 1rem;
+  padding-right: 50px;
+  max-width: none;
 }
 .about-page .sec-story img, .about-page .box3 img {
   aspect-ratio: 3/2;
